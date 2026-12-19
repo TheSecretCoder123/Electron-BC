@@ -10,15 +10,22 @@
     border-radius: 8px; 
     padding: 8px; 
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+    /* BC R135 sets html { font-size: min(4dvh, 2dvw) }; without a size of its own the list inherits ~28px */
+    font-size: 16px;
+    line-height: 1.2;
 }
 .ebc-suggestion-list {
     border:none;
     max-height: min(320px, 50vh);
     overflow-y: auto;
+    overflow-x: hidden;
 }
 .ebc-suggestion-item {
     padding: 8px;
     cursor: pointer;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 .ebc-suggestion-item:hover {
     background-color: #f0f0f0;
